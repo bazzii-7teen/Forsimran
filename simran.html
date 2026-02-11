@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hey Simran ✨</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            overflow-x: hidden;
+            background: linear-gradient(135deg, #ffeaa7 0%, #fab1a0 25%, #ff7675 50%, #fd79a8 75%, #a29bfe 100%);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            min-height: 100vh;
+        }
+        
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .handwritten {
+            font-family: 'Dancing Script', cursive;
+        }
+        
+        .float-slow {
+            animation: floatSlow 8s ease-in-out infinite;
+        }
+        
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-25px) rotate(3deg); }
+        }
+        
+        .float-medium {
+            animation: floatMedium 6s ease-in-out infinite;
+        }
+        
+        @keyframes floatMedium {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .pulse-soft {
+            animation: pulseSoft 4s ease-in-out infinite;
+        }
+        
+        @keyframes pulseSoft {
+            0%, 100% { transform: scale(1); opacity: 0.9; }
+            50% { transform: scale(1.05); opacity: 1; }
+        }
+        
+        .spin-slow {
+            animation: spinSlow 20s linear infinite;
+        }
+        
+        @keyframes spinSlow {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        
+        .wiggle {
+            animation: wiggle 3s ease-in-out infinite;
+        }
+        
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(-3deg); }
+            50% { transform: rotate(3deg); }
+        }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+        }
+        
+        .hidden-card {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .show-card {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .star {
+            position: absolute;
+            color: white;
+            opacity: 0;
+            animation: twinkle 3s infinite;
+        }
+        
+        @keyframes twinkle {
+            0%, 100% { opacity: 0; transform: scale(0.5); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        
+        .heart-float {
+            position: fixed;
+            pointer-events: none;
+            animation: heartFloat 4s ease-out forwards;
+            font-size: 24px;
+        }
+        
+        @keyframes heartFloat {
+            0% { transform: translateY(0) scale(0); opacity: 1; }
+            100% { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+        }
+        
+        .bubble {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            animation: rise 15s infinite ease-in;
+        }
+        
+        @keyframes rise {
+            0% { bottom: -100px; transform: translateX(0); }
+            50% { transform: translateX(100px); }
+            100% { bottom: 100vh; transform: translateX(-100px); }
+        }
+        
+        .glow-text {
+            text-shadow: 0 0 20px rgba(255, 255, 255, 0.8), 0 0 40px rgba(255, 255, 255, 0.4);
+        }
+        
+        .shake:hover {
+            animation: shake 0.5s;
+        }
+        
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px) rotate(-5deg); }
+            75% { transform: translateX(5px) rotate(5deg); }
+        }
+        
+        .bounce-gentle {
+            animation: bounceGentle 2s infinite;
+        }
+        
+        @keyframes bounceGentle {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="text-gray-800 relative">
+    <!-- Floating Bubbles Background -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div class="bubble w-4 h-4 left-10" style="animation-delay: 0s;"></div>
+        <div class="bubble w-6 h-6 left-20" style="animation-delay: 2s;"></div>
+        <div class="bubble w-3 h-3 left-30" style="animation-delay: 4s;"></div>
+        <div class="bubble w-5 h-5 left-50" style="animation-delay: 1s;"></div>
+        <div class="bubble w-4 h-4 left-70" style="animation-delay: 3s;"></div>
+        <div class="bubble w-6 h-6 left-80" style="animation-delay: 5s;"></div>
+        <div class="bubble w-3 h-3 left-90" style="animation-delay: 2.5s;"></div>
+    </div>
+
+    <!-- Stars -->
+    <div class="fixed inset-0 pointer-events-none z-0">
+        <div class="star text-yellow-200 text-2xl top-20 left-10" style="animation-delay: 0s;">✦</div>
+        <div class="star text-white text-xl top-40 left-80" style="animation-delay: 1s;">✧</div>
+        <div class="star text-yellow-100 text-2xl top-60 left-20" style="animation-delay: 2s;">✦</div>
+        <div class="star text-white text-lg top-10 left-60" style="animation-delay: 1.5s;">✧</div>
+        <div class="star text-yellow-200 text-xl top-80 left-70" style="animation-delay: 0.5s;">✦</div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center px-4 z-10">
+        <div class="text-center max-w-3xl mx-auto">
+            <div class="float-slow mb-8 inline-block">
+                <span class="text-9xl filter drop-shadow-2xl">🌻</span>
+            </div>
+            
+            <h1 class="handwritten text-6xl md:text-8xl font-bold text-white mb-6 glow-text drop-shadow-lg">
+                hey simran
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-white/90 mb-4 font-medium drop-shadow-md">
+                sania made this for you 💜
+            </p>
+            
+            <p class="text-lg text-white/80 mb-12 max-w-xl mx-auto leading-relaxed">
+                just a little something to make you smile today. keep scrolling, okay?
+            </p>
+
+            <div class="bounce-gentle">
+                <button onclick="document.getElementById('section1').scrollIntoView({behavior: 'smooth'})" 
+                        class="px-8 py-4 bg-white/30 backdrop-blur-md border-2 border-white/50 text-white rounded-full text-lg font-bold hover:bg-white/50 transition-all duration-300 shadow-lg hover:scale-110">
+                    open me ✨
+                </button>
+            </div>
+        </div>
+
+        <!-- Floating Decorations -->
+        <div class="absolute top-20 right-10 text-5xl float-medium opacity-80">🦋</div>
+        <div class="absolute bottom-32 left-10 text-4xl wiggle opacity-80">🌸</div>
+        <div class="absolute top-40 left-20 text-3xl float-slow opacity-60" style="animation-delay: 1s;">☁️</div>
+        <div class="absolute bottom-20 right-20 text-5xl pulse-soft opacity-80">✨</div>
+    </section>
+    <!-- First Message -->
+    <section id="section1" class="py-20 px-4 relative z-10">
+        <div class="max-w-2xl mx-auto">
+            <div class="glass rounded-3xl p-8 md:p-12 hidden-card scroll-show transform hover:scale-[1.02] transition-transform duration-500">
+                <div class="text-center mb-6">
+                    <span class="text-6xl float-medium inline-block">💌</span>
+                </div>
+                
+                <h2 class="handwritten text-4xl md:text-5xl text-white text-center mb-8 drop-shadow-md">
+                    just wanted to say...
+                </h2>
+                
+                <div class="space-y-6 text-lg text-white/95 leading-relaxed text-center">
+                    <p>
+                        i know things feel a bit much lately. like your mind won't quiet down and everything feels heavier than usual. 
+                    </p>
+                    
+                    <p class="handwritten text-2xl text-yellow-200 drop-shadow-md">
+                        but i want you to know something...
+                    </p>
+                    
+                    <p>
+                        you're doing better than you think you are. really. some days just suck, and that's okay. you don't have to be perfect all the time.
+                    </p>
+
+                    <div class="py-6">
+                        <span class="text-5xl shake inline-block cursor-pointer" onclick="createHeart(event)">💜</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gentle Reminder -->
+    <section class="py-20 px-4 relative z-10">
+        <div class="max-w-2xl mx-auto">
+            <div class="glass rounded-3xl p-8 md:p-12 hidden-card scroll-show text-center">
+                <span class="text-6xl mb-6 inline-block pulse-soft">🌙</span>
+                
+                <h3 class="handwritten text-3xl md:text-4xl text-white mb-6 drop-shadow-md">
+                    gentle reminder
+                </h3>
+                
+                <div class="space-y-4 text-white/90 text-lg">
+                    <p>it's okay to take a break from everything.</p>
+                    <p>it's okay to not have it all figured out right now.</p>
+                    <p>it's okay to just... be.</p>
+                    
+                    <div class="mt-8 p-6 bg-white/20 rounded-2xl border border-white/30">
+                        <p class="handwritten text-2xl text-yellow-100">
+                            "this feeling is temporary. you are not."
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="mt-8 flex justify-center space-x-4 text-3xl">
+                    <span class="float-medium" style="animation-delay: 0s;">🌿</span>
+                    <span class="float-medium" style="animation-delay: 0.5s;">🍃</span>
+                    <span class="float-medium" style="animation-delay: 1s;">🌿</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Happy Jar -->
+    <section class="py-20 px-4 relative z-10">
+        <div class="max-w-2xl mx-auto text-center">
+            <div class="glass rounded-3xl p-8 md:p-12 hidden-card scroll-show">
+                <h3 class="handwritten text-4xl text-white mb-4 drop-shadow-md">
+                    your happy jar 🍯
+                </h3>
+                <p class="text-white/80 mb-8">click the jar whenever you need a little boost</p>
+                
+                <button onclick="pullFromJar()" class="relative group">
+                    <span id="jar" class="text-8xl transition-transform duration-300 group-hover:scale-110 inline-block shake">
+                        🍯
+                    </span>
+                    <div class="absolute -top-2 -right-2 w-6 h-6 bg-yellow-300 rounded-full animate-ping opacity-75"></div>
+                </button>
+                
+                <div id="jar-message" class="mt-8 p-6 bg-white/30 rounded-2xl hidden transform transition-all duration-500">
+                    <p id="jar-text" class="text-xl text-white font-medium"></p>
+                    <button onclick="closeJar()" class="mt-4 text-sm text-white/70 hover:text-white underline">close</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Breathe With Me -->
+    <section class="py-20 px-4 relative z-10">
+        <div class="max-w-xl mx-auto text-center">
+            <div class="glass rounded-3xl p-8 md:p-12 hidden-card scroll-show">
+                <span class="text-5xl mb-4 inline-block float-slow">🫧</span>
+                <h3 class="handwritten text-3xl text-white mb-6 drop-shadow-md">let's breathe together</h3>
+                
+                <div class="relative w-40 h-40 mx-auto mb-8">
+                    <div id="breath-circle" class="w-full h-full bg-gradient-to-br from-pink-300/50 to-purple-300/50 rounded-full flex items-center justify-center text-white text-lg font-bold border-2 border-white/30 transition-all duration-[4000ms] shadow-lg">
+                        <span id="breath-text">breathe in</span>
+                    </div>
+                    <div class="absolute inset-0 bg-white/20 rounded-full animate-ping"></div>
+                </div>
+                
+                <button onclick="toggleBreath()" id="breath-btn" class="px-6 py-3 bg-white/30 hover:bg-white/50 text-white rounded-full font-semibold transition-all duration-300 border border-white/40">
+                    start breathing
+                </button>
+                
+                <p class="mt-6 text-white/70 text-sm">4 seconds in, hold, 4 seconds out</p>
+            </div>
+        </div>
+    </section>
+    <!-- Little Things -->
+    <section class="py-20 px-4 relative z-10">
+        <div class="max-w-3xl mx-auto">
+            <div class="glass rounded-3xl p-8 md:p-12 hidden-card scroll-show">
+                <h3 class="handwritten text-4xl text-white text-center mb-8 drop-shadow-md">
+                    little things that matter ✨
+                </h3>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                    <div class="bg-white/20 p-4 rounded-2xl text-center hover:bg-white/30 transition-all duration-300 cursor-pointer transform hover:scale-105" onclick="sparkle(this)">
+                        <span class="text-4xl mb-2 block">☕</span>
+                        <p class="text-white text-sm">warm drinks</p>
+                    </div>
+                    <div class="bg-white/20 p-4 rounded-2xl text-center hover:bg-white/30 transition-all duration-300 cursor-pointer transform hover:scale-105" onclick="sparkle(this)">
+                        <span class="text-4xl mb-2 block">🌅</span>
+                        <p class="text-white text-sm">sunsets</p>
+                    </div>
+                    <div class="bg-white/20 p-4 rounded-2xl text-center hover:bg-white/30 transition-all duration-300 cursor-pointer transform hover:scale-105" onclick="sparkle(this)">
+                        <span class="text-4xl mb-2 block">🎵</span>
+                        <p class="text-white text-sm">good songs</p>
+                    </div>
+                    <div class="bg-white/20 p-4 rounded-2xl text-center hover:bg-white/30 transition-all duration-300 cursor-pointer transform hover:scale-105" onclick="sparkle(this)">
+                        <span class="text-4xl mb-2 block">📚</span>
+                        <p class="text-white text-sm">cozy books</p>
+                    </div>
+                    <div class="bg-white/20 p-4 rounded-2xl text-center hover:bg-white/30 transition-all duration-300 cursor-pointer transform hover:scale-105" onclick="sparkle(this)">
+                        <span class="text-4xl mb-2 block">🌧️</span>
+                        <p class="text-white text-sm">rain sounds</p>
+                    </div>
+                    <div class="bg-white/20 p-4 rounded-2xl text-center hover:bg-white/30 transition-all duration-300 cursor-pointer transform hover:scale-105" onclick="sparkle(this)">
+                        <span class="text-4xl mb-2 block">🤗</span>
+                        <p class="text-white text-sm">tight hugs</p>
+                    </div>
+                </div>
+                
+                <p class="text-center text-white/80 mt-6 text-sm">click any that make you smile</p>
+            </div>
+        </div>
+    </section>
+    <!-- Final Message -->
+    <section class="py-24 px-4 relative z-10">
+        <div class="max-w-2xl mx-auto text-center">
+            <div class="hidden-card scroll-show">
+                <div class="text-6xl mb-6 float-slow inline-block">🌈</div>
+                
+                <h2 class="handwritten text-5xl md:text-6xl text-white mb-8 glow-text drop-shadow-lg">
+                    you've got this, simran
+                </h2>
+                
+                <div class="glass rounded-3xl p-8 md:p-10 inline-block max-w-xl">
+                    <p class="text-lg text-white/90 leading-relaxed mb-6">
+                        however you're feeling right now is valid. but remember—<br><br>
+                        you are so loved. by sania, by so many people, and most importantly, you deserve to love yourself too, even on the messy days.
+                    </p>
+                    
+                    <p class="handwritten text-2xl text-yellow-200 mb-6">
+                        better days are coming. i promise.
+                    </p>
+                    
+                    <div class="flex justify-center space-x-6 text-4xl mt-8">
+                        <span class="bounce-gentle" style="animation-delay: 0s;">✨</span>
+                        <span class="bounce-gentle" style="animation-delay: 0.2s;">💖</span>
+                        <span class="bounce-gentle" style="animation-delay: 0.4s;">✨</span>
+                    </div>
+                </div>
+                
+                <p class="mt-12 text-white/60 text-sm">
+                    made with lots of love by sania 🌸
+                </p>
+                
+                <button onclick="document.body.scrollTo({top: 0, behavior: 'smooth'})" class="mt-8 px-6 py-3 bg-white/20 hover:bg-white/30 text-white rounded-full text-sm transition-all duration-300 border border-white/30">
+                    back to top ↑
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center text-white/40 text-sm relative z-10">
+        <p>keep shining ✨</p>
+    </footer>
+    <script>
+        // Scroll Animation Observer
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('show-card');
+                    entry.target.classList.remove('hidden-card');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.scroll-show').forEach((el) => observer.observe(el));
+
+        // Happy Jar Messages
+        const jarMessages = [
+            "you are enough, exactly as you are 💜",
+            "sania thinks you're pretty amazing, just so you know 🌟",
+            "it's okay to rest. you don't have to have it all together 🌿",
+            "you've survived 100% of your bad days so far. that's pretty incredible ✨",
+            "your feelings matter. your struggles matter. you matter 💫",
+            "tomorrow is a new chance to feel a little lighter ☀️",
+            "you're stronger than you give yourself credit for 🌻",
+            "it's okay to ask for help. it's okay to not be okay sometimes 🤗",
+            "the people who love you? they love the real you, not a perfect version 💜",
+            "this moment, right now, will pass. and you'll still be here, still growing 🌱"
+        ];
+
+        function pullFromJar() {
+            const msgDiv = document.getElementById('jar-message');
+            const msgText = document.getElementById('jar-text');
+            const jar = document.getElementById('jar');
+            
+            // Animate jar
+            jar.style.transform = 'rotate(-20deg) scale(0.9)';
+            setTimeout(() => {
+                jar.style.transform = 'rotate(0deg) scale(1)';
+            }, 300);
+            
+            // Show message
+            const randomMsg = jarMessages[Math.floor(Math.random() * jarMessages.length)];
+            msgText.textContent = randomMsg;
+            msgDiv.classList.remove('hidden');
+            msgDiv.classList.add('animate-fade-in');
+            
+            // Create hearts
+            for(let i = 0; i < 5; i++) {
+                setTimeout(() => createHeart({clientX: window.innerWidth/2 + (Math.random()-0.5)*100, clientY: window.innerHeight/2}), i*100);
+            }
+        }
+
+        function closeJar() {
+            document.getElementById('jar-message').classList.add('hidden');
+        }
+
+        // Breathing Exercise
+        let breathing = false;
+        let breathInterval;
+
+        function toggleBreath() {
+            const circle = document.getElementById('breath-circle');
+            const text = document.getElementById('breath-text');
+            const btn = document.getElementById('breath-btn');
+            
+            if (breathing) {
+                clearTimeout(breathInterval);
+                circle.style.transform = 'scale(1)';
+                text.textContent = 'breathe in';
+                btn.textContent = 'start breathing';
+                breathing = false;
+            } else {
+                breathing = true;
+                btn.textContent = 'stop';
+                
+                function breatheCycle() {
+                    if (!breathing) return;
+                    
+                    // Inhale
+                    text.textContent = 'breathe in...';
+                    circle.style.transform = 'scale(1.5)';
+                    
+                    breathInterval = setTimeout(() => {
+                        if (!breathing) return;
+                        // Hold
+                        text.textContent = 'hold...';
+                        
+                        breathInterval = setTimeout(() => {
+                            if (!breathing) return;
+                            // Exhale
+                            text.textContent = 'breathe out...';
+                            circle.style.transform = 'scale(1)';
+                            
+                            breathInterval = setTimeout(breatheCycle, 4000);
+                        }, 2000);
+                    }, 4000);
+                }
+                breatheCycle();
+            }
+        }
+
+        // Heart Animation
+        function createHeart(e) {
+            const heart = document.createElement('div');
+            heart.className = 'heart-float';
+            heart.textContent = ['💜', '💖', '💕', '✨', '🌸'][Math.floor(Math.random() * 5)];
+            heart.style.left = (e.clientX || window.innerWidth/2) + 'px';
+            heart.style.top = (e.clientY || window.innerHeight/2) + 'px';
+            heart.style.color = ['#ff6b9d', '#c44569', '#f8b500', '#a29bfe'][Math.floor(Math.random() * 4)];
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 4000);
+        }
+
+        // Sparkle Effect
+        function sparkle(element) {
+            const rect = element.getBoundingClientRect();
+            for(let i = 0; i < 6; i++) {
+                setTimeout(() => {
+                    createHeart({
+                        clientX: rect.left + rect.width/2 + (Math.random()-0.5)*50,
+                        clientY: rect.top + rect.height/2 + (Math.random()-0.5)*50
+                    });
+                }, i*50);
+            }
+        }
+
+        // Random hearts on click
+        document.addEventListener('click', (e) => {
+            if (Math.random() > 0.8) {
+                createHeart(e);
+            }
+        });
+    </script>
+</body>
+</html>
